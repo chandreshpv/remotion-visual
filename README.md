@@ -1,4 +1,4 @@
-# Remotion Visual — Claude Skill for Product Videos
+# Remotion Claude Skill for Product Videos
 
 A Claude Code skill for producing premium product / feature launch videos with [Remotion](https://www.remotion.dev/). Born from real production work on the **SureCart 4.2 launch video** — built with Claude Code + Remotion 4.x.
 
